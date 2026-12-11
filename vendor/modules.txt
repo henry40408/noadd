@@ -18,8 +18,8 @@ github.com/google/uuid
 # github.com/mattn/go-isatty v0.0.24
 ## explicit; go 1.20
 github.com/mattn/go-isatty
-# github.com/miekg/dns v1.1.73
-## explicit; go 1.25.0
+# github.com/miekg/dns v1.1.74
+## explicit; go 1.26.0
 github.com/miekg/dns
 # github.com/ncruces/go-strftime v1.1.0
 ## explicit; go 1.24
@@ -33,7 +33,7 @@ golang.org/x/crypto/acme
 golang.org/x/crypto/acme/autocert
 golang.org/x/crypto/argon2
 golang.org/x/crypto/blake2b
-# golang.org/x/net v0.62.0
+# golang.org/x/net v0.63.0
 ## explicit; go 1.26.0
 golang.org/x/net/bpf
 golang.org/x/net/idna
@@ -86,7 +86,7 @@ modernc.org/mathutil
 # modernc.org/memory v1.12.1
 ## explicit; go 1.23.0
 modernc.org/memory
-# modernc.org/sqlite v1.63.0
+# modernc.org/sqlite v1.64.0
 ## explicit; go 1.26.0
 modernc.org/sqlite
 modernc.org/sqlite/lib
